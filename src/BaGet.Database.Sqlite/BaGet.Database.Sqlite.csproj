@@ -9,6 +9,13 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="$(MicrosoftEntityFrameworkCorePackageVersion)" />
+    <!--
+      Override the transitive SQLitePCLRaw chain pinning it to a patched version.
+      SQLitePCLRaw 2.1.11 bundles SQLite < 3.50.2 which has CVE-2025-6965
+      (GHSA-2m69-gcr7-jv3q, high severity, NU1903). 2.1.12 is the first patched
+      2.1.x release and is a drop-in for the EF Core Sqlite provider.
+    -->
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.12" />
   </ItemGroup>
 
   <ItemGroup>
