@@ -38,7 +38,7 @@
   <!-- NuGet dependencies shared across projects -->
   <PropertyGroup>
     <MicrosoftAspNetCorePackageVersion>10.0.0</MicrosoftAspNetCorePackageVersion>
-    <MicrosoftEntityFrameworkCorePackageVersion>9.0.18</MicrosoftEntityFrameworkCorePackageVersion>
+    <MicrosoftEntityFrameworkCorePackageVersion>10.0.0</MicrosoftEntityFrameworkCorePackageVersion>
     <MicrosoftExtensionsPackageVersion>10.0.0</MicrosoftExtensionsPackageVersion>
     <NuGetPackageVersion>6.14.0</NuGetPackageVersion>
   </PropertyGroup>
