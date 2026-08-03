@@ -20,7 +20,6 @@ For more information, please refer to the [documentation].
 ## Features
 
 * **Cross-platform**: runs on Windows, macOS, and Linux!
-* **Cloud native**: supports [Docker], [Azure], [AWS], [Google Cloud], [Alibaba Cloud]
 * **Offline support**: [mirror a NuGet server] to speed up builds and enable offline downloads
 
 Stay tuned, more features are planned!
@@ -40,9 +39,5 @@ Stay tuned, more features are planned!
 
 [Documentation]: https://loic-sharma.github.io/BaGet/
 [Docker]: https://loic-sharma.github.io/BaGet/installation/docker/
-[Azure]: https://loic-sharma.github.io/BaGet/installation/azure/
-[AWS]: https://loic-sharma.github.io/BaGet/installation/aws/
-[Google Cloud]: https://loic-sharma.github.io/BaGet/installation/gcp/
-[Alibaba Cloud]: https://loic-sharma.github.io/BaGet/installation/aliyun/
 
 [Mirror a NuGet server]: https://loic-sharma.github.io/BaGet/configuration/#enable-read-through-caching

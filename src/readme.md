@@ -9,15 +9,5 @@ These folders contain the core components of BaGet:
 
 These folders contain database-specific components of BaGet:
 
-* `BaGet.Database.MySql` - BaGet's MySQL database provider.
-* `BaGet.Database.PostgreSql` - BaGet's PostgreSql database provider.
 * `BaGet.Database.Sqlite` - BaGet's SQLite database provider.
-* `BaGet.Database.SqlServer` - BaGet's Microsoft SQL Server database provider.
-
-These folders contain cloud-specific components of BaGet:
-
-* `BaGet.Aliyun` - BaGet's Alibaba Cloud(Aliyun) provider.
-* `BaGet.Aws` - BaGet's Amazon Web Services provider.
-* `BaGet.Azure` - BaGet's Azure provider.
-* `BaGet.Gcp` - BaGet's Google Cloud Platform provider.
 
